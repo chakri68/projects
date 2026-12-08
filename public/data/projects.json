@@ -285,7 +285,7 @@
     "coverImage": "https://projects.chakri.me/og-image.png",
     "createdAt": "2026-07-07T14:45:12Z",
     "updatedAt": "2026-11-12T11:53:25Z",
-    "pushedAt": "2026-12-06T11:41:52Z"
+    "pushedAt": "2026-12-07T13:03:52Z"
   },
   {
     "id": "1385079201",
@@ -611,7 +611,7 @@
     "coverImage": "https://avatars.githubusercontent.com/u/99131274?v=4?s=400",
     "createdAt": "2022-02-06T14:52:39Z",
     "updatedAt": "2026-06-29T14:34:22Z",
-    "pushedAt": "2026-12-07T06:28:31Z"
+    "pushedAt": "2026-12-08T09:58:09Z"
   },
   {
     "id": "1261918394",
@@ -2268,6 +2268,29 @@
     "pushedAt": "2022-09-16T14:11:23Z"
   },
   {
+    "id": "1487260929",
+    "repoName": "money-pay",
+    "slug": "money-pay",
+    "title": "money-pay",
+    "description": "A client-only page that opens a UPI app from a Money pay link",
+    "repoUrl": "https://github.com/chakri68/money-pay",
+    "liveUrl": "https://chakri.me/money-pay/",
+    "tags": [],
+    "language": "HTML",
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "isArchived": false,
+    "isFork": false,
+    "isFeatured": false,
+    "show": true,
+    "status": "live",
+    "hasReadme": false,
+    "createdAt": "2026-12-07T15:48:27Z",
+    "updatedAt": "2026-12-07T15:48:39Z",
+    "pushedAt": "2026-12-07T17:59:20Z"
+  },
+  {
     "id": "1404543840",
     "repoName": "many-wordles",
     "slug": "many-wordles",
@@ -2609,6 +2632,28 @@
     "createdAt": "2022-12-06T14:39:39Z",
     "updatedAt": "2022-12-06T14:40:53Z",
     "pushedAt": "2022-12-06T14:41:33Z"
+  },
+  {
+    "id": "1487588510",
+    "repoName": "aoc-2026",
+    "slug": "aoc-2026",
+    "title": "aoc-2026",
+    "description": null,
+    "repoUrl": "https://github.com/chakri68/aoc-2026",
+    "tags": [],
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "isArchived": false,
+    "isFork": false,
+    "isFeatured": false,
+    "show": true,
+    "status": "wip",
+    "hasReadme": false,
+    "createdAt": "2026-12-07T20:44:50Z",
+    "updatedAt": "2026-12-07T20:45:21Z",
+    "pushedAt": "2026-12-07T20:45:18Z"
   },
   {
     "id": "1457371888",
