@@ -263,6 +263,78 @@
     "pushedAt": "2025-10-04T16:47:19Z"
   },
   {
+    "id": "1493598140",
+    "repoName": "actual",
+    "slug": "actual",
+    "title": "actual",
+    "description": "A local-first personal finance app",
+    "repoUrl": "https://github.com/chakri68/actual",
+    "liveUrl": "https://actualbudget.org",
+    "tags": [],
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "isArchived": false,
+    "isFork": true,
+    "isFeatured": false,
+    "show": false,
+    "status": "live",
+    "hasReadme": true,
+    "readmeUrl": "https://raw.githubusercontent.com/chakri68/actual/master/README.md",
+    "coverImage": "https://actualbudget.org/img/og.webp",
+    "createdAt": "2026-12-12T06:44:59Z",
+    "updatedAt": "2026-12-12T06:45:00Z",
+    "pushedAt": "2026-12-11T21:59:26Z"
+  },
+  {
+    "id": "1493110847",
+    "repoName": "excalidraw",
+    "slug": "excalidraw",
+    "title": "excalidraw",
+    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+    "repoUrl": "https://github.com/chakri68/excalidraw",
+    "liveUrl": "https://excalidraw.com",
+    "tags": [],
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "isArchived": false,
+    "isFork": true,
+    "isFeatured": false,
+    "show": false,
+    "status": "live",
+    "hasReadme": true,
+    "readmeUrl": "https://raw.githubusercontent.com/chakri68/excalidraw/master/README.md",
+    "coverImage": "https://excalidraw.com/og-image-3.png",
+    "createdAt": "2026-12-11T19:41:45Z",
+    "updatedAt": "2026-12-11T19:41:46Z",
+    "pushedAt": "2026-12-11T19:11:43Z"
+  },
+  {
+    "id": "1493108521",
+    "repoName": "tabularis",
+    "slug": "tabularis",
+    "title": "tabularis",
+    "description": "Open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.",
+    "repoUrl": "https://github.com/chakri68/tabularis",
+    "liveUrl": "https://tabularis.dev",
+    "tags": [],
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "isArchived": false,
+    "isFork": true,
+    "isFeatured": false,
+    "show": false,
+    "status": "live",
+    "hasReadme": true,
+    "readmeUrl": "https://raw.githubusercontent.com/chakri68/tabularis/main/README.md",
+    "coverImage": "https://tabularis.dev/img/og.png",
+    "createdAt": "2026-12-11T19:39:20Z",
+    "updatedAt": "2026-12-11T19:39:21Z",
+    "pushedAt": "2026-12-11T19:16:43Z"
+  },
+  {
     "id": "1292463261",
     "repoName": "projects",
     "slug": "projects",
@@ -285,7 +357,7 @@
     "coverImage": "https://projects.chakri.me/og-image.png",
     "createdAt": "2026-07-07T14:45:12Z",
     "updatedAt": "2026-11-12T11:53:25Z",
-    "pushedAt": "2026-12-10T17:57:46Z"
+    "pushedAt": "2026-12-11T19:18:31Z"
   },
   {
     "id": "1385079201",
@@ -611,7 +683,7 @@
     "coverImage": "https://avatars.githubusercontent.com/u/99131274?v=4?s=400",
     "createdAt": "2022-02-06T14:52:39Z",
     "updatedAt": "2026-06-29T14:34:22Z",
-    "pushedAt": "2026-12-11T13:51:22Z"
+    "pushedAt": "2026-12-12T13:49:07Z"
   },
   {
     "id": "1261918394",
@@ -2676,7 +2748,7 @@
     "hasReadme": false,
     "createdAt": "2026-12-07T20:44:50Z",
     "updatedAt": "2026-12-07T20:45:21Z",
-    "pushedAt": "2026-12-07T20:45:18Z"
+    "pushedAt": "2026-12-12T08:14:45Z"
   },
   {
     "id": "1457371888",
