@@ -263,6 +263,30 @@
     "pushedAt": "2025-10-04T16:47:19Z"
   },
   {
+    "id": "1499446347",
+    "repoName": "neural-atlas",
+    "slug": "neural-atlas",
+    "title": "neural-atlas",
+    "description": "Explore recorded language-model MLP activations like a map — static browser viewer + local capture runtime",
+    "repoUrl": "https://github.com/chakri68/neural-atlas",
+    "liveUrl": "https://chakri.me/neural-atlas/",
+    "tags": [],
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "isArchived": false,
+    "isFork": false,
+    "isFeatured": false,
+    "show": true,
+    "status": "live",
+    "hasReadme": true,
+    "readmeUrl": "https://raw.githubusercontent.com/chakri68/neural-atlas/main/README.md",
+    "createdAt": "2026-12-16T15:40:50Z",
+    "updatedAt": "2026-12-16T15:41:07Z",
+    "pushedAt": "2026-12-17T07:41:26Z"
+  },
+  {
     "id": "1493598140",
     "repoName": "actual",
     "slug": "actual",
@@ -357,7 +381,7 @@
     "coverImage": "https://projects.chakri.me/og-image.png",
     "createdAt": "2026-07-07T14:45:12Z",
     "updatedAt": "2026-11-12T11:53:25Z",
-    "pushedAt": "2026-12-15T22:54:51Z"
+    "pushedAt": "2026-12-16T14:10:48Z"
   },
   {
     "id": "1385079201",
@@ -683,7 +707,7 @@
     "coverImage": "https://avatars.githubusercontent.com/u/99131274?v=4?s=400",
     "createdAt": "2022-02-06T14:52:39Z",
     "updatedAt": "2026-06-29T14:34:22Z",
-    "pushedAt": "2026-12-16T11:07:17Z"
+    "pushedAt": "2026-12-17T04:47:46Z"
   },
   {
     "id": "1261918394",
